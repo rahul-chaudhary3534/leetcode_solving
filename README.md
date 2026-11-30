@@ -119,6 +119,7 @@ MY LEETCODE JOURNEY
 | [0048-rotate-image](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0048-rotate-image) |
 | [0060-permutation-sequence](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0060-permutation-sequence) |
 | [0089-gray-code](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0089-gray-code) |
+| [0096-unique-binary-search-trees](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0268-missing-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -212,6 +213,7 @@ MY LEETCODE JOURNEY
 | [0087-scramble-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0087-scramble-string) |
 | [0091-decode-ways](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0091-decode-ways) |
 | [0095-unique-binary-search-trees-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0096-unique-binary-search-trees) |
 | [0118-pascals-triangle](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0152-maximum-product-subarray) |
@@ -359,6 +361,7 @@ MY LEETCODE JOURNEY
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -372,6 +375,7 @@ MY LEETCODE JOURNEY
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -388,6 +392,7 @@ MY LEETCODE JOURNEY
 |  |
 | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0095-unique-binary-search-trees-ii) |
+| [0096-unique-binary-search-trees](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0098-validate-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0450-delete-node-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0701-insert-into-a-binary-search-tree) |
