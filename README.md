@@ -266,6 +266,7 @@ MY LEETCODE JOURNEY
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -314,6 +315,7 @@ MY LEETCODE JOURNEY
 | [0110-balanced-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0110-balanced-binary-tree) |
 | [0113-path-sum-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0386-lexicographical-numbers](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0386-lexicographical-numbers) |
 | [0543-diameter-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0543-diameter-of-binary-tree) |
@@ -397,6 +399,7 @@ MY LEETCODE JOURNEY
 | [0110-balanced-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0110-balanced-binary-tree) |
 | [0113-path-sum-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0543-diameter-of-binary-tree) |
@@ -421,6 +424,7 @@ MY LEETCODE JOURNEY
 | [0110-balanced-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0110-balanced-binary-tree) |
 | [0113-path-sum-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0113-path-sum-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0543-diameter-of-binary-tree) |
@@ -453,6 +457,7 @@ MY LEETCODE JOURNEY
 | [0092-reverse-linked-list-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0092-reverse-linked-list-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0206-reverse-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
