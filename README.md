@@ -105,6 +105,7 @@ MY LEETCODE JOURNEY
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [1537-get-the-maximum-score](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/1537-get-the-maximum-score) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2375-construct-smallest-number-from-di-string) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Sorting
 |  |
@@ -371,6 +372,7 @@ MY LEETCODE JOURNEY
 | [0115-distinct-subsequences](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0115-distinct-subsequences) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [0647-palindromic-substrings](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0647-palindromic-substrings) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2375-construct-smallest-number-from-di-string) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Number Theory
 |  |
@@ -392,6 +394,7 @@ MY LEETCODE JOURNEY
 | [0094-binary-tree-inorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0094-binary-tree-inorder-traversal) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0144-binary-tree-preorder-traversal) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Tree
 |  |
 | ------- |
@@ -522,6 +525,7 @@ MY LEETCODE JOURNEY
 | [0095-unique-binary-search-trees-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0113-path-sum-ii) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
+| [2375-construct-smallest-number-from-di-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Bracket Sequences
 |  |
 | ------- |
