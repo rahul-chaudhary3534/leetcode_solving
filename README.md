@@ -38,6 +38,7 @@ MY LEETCODE JOURNEY
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0130-surrounded-regions](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -265,6 +266,7 @@ MY LEETCODE JOURNEY
 | [0059-spiral-matrix-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0085-maximal-rectangle) |
+| [0130-surrounded-regions](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0130-surrounded-regions) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [1301-number-of-paths-with-max-score](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/1301-number-of-paths-with-max-score) |
@@ -281,6 +283,7 @@ MY LEETCODE JOURNEY
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
+| [0130-surrounded-regions](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0130-surrounded-regions) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -288,6 +291,7 @@ MY LEETCODE JOURNEY
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0130-surrounded-regions) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -333,6 +337,7 @@ MY LEETCODE JOURNEY
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0130-surrounded-regions](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0386-lexicographical-numbers](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0386-lexicographical-numbers) |
 | [0543-diameter-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0543-diameter-of-binary-tree) |
