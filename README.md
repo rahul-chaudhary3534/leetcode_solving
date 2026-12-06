@@ -122,6 +122,7 @@ MY LEETCODE JOURNEY
 | [0056-merge-intervals](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0229-majority-element-ii) |
@@ -164,6 +165,7 @@ MY LEETCODE JOURNEY
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0086-partition-list) |
 | [0143-reorder-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0283-move-zeroes) |
 | [0647-palindromic-substrings](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0647-palindromic-substrings) |
@@ -215,6 +217,7 @@ MY LEETCODE JOURNEY
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0240-search-a-2d-matrix-ii) |
@@ -369,6 +372,7 @@ MY LEETCODE JOURNEY
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -512,6 +516,7 @@ MY LEETCODE JOURNEY
 | [0143-reorder-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
