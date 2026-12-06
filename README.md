@@ -41,6 +41,7 @@ MY LEETCODE JOURNEY
 | [0130-surrounded-regions](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0137-single-number-ii) |
+| [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
@@ -88,6 +89,7 @@ MY LEETCODE JOURNEY
 | [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0138-copy-list-with-random-pointer) |
+| [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0268-missing-number) |
@@ -245,6 +247,7 @@ MY LEETCODE JOURNEY
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0132-palindrome-partitioning-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0132-palindrome-partitioning-ii) |
+| [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0152-maximum-product-subarray) |
 | [0647-palindromic-substrings](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0918-maximum-sum-circular-subarray) |
@@ -388,6 +391,7 @@ MY LEETCODE JOURNEY
 | [0115-distinct-subsequences](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0132-palindrome-partitioning-ii) |
+| [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [0647-palindromic-substrings](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0647-palindromic-substrings) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2375-construct-smallest-number-from-di-string) |
@@ -545,6 +549,7 @@ MY LEETCODE JOURNEY
 | [0089-gray-code](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0089-gray-code) |
 | [0095-unique-binary-search-trees-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0113-path-sum-ii) |
+| [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2375-construct-smallest-number-from-di-string) |
 ## Bracket Sequences
@@ -555,6 +560,7 @@ MY LEETCODE JOURNEY
 ## Trie
 |  |
 | ------- |
+| [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [0386-lexicographical-numbers](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0386-lexicographical-numbers) |
 ## String Matching
@@ -590,4 +596,8 @@ MY LEETCODE JOURNEY
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
+## Memoization
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 <!---LeetCode Topics End-->
