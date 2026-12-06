@@ -87,6 +87,7 @@ MY LEETCODE JOURNEY
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0133-clone-graph) |
+| [0138-copy-list-with-random-pointer](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0138-copy-list-with-random-pointer) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0268-missing-number) |
@@ -499,6 +500,7 @@ MY LEETCODE JOURNEY
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0138-copy-list-with-random-pointer](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0138-copy-list-with-random-pointer) |
 | [0206-reverse-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
