@@ -240,6 +240,7 @@ MY LEETCODE JOURNEY
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0132-palindrome-partitioning-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0132-palindrome-partitioning-ii) |
 | [0152-maximum-product-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0152-maximum-product-subarray) |
 | [0647-palindromic-substrings](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0918-maximum-sum-circular-subarray) |
@@ -379,6 +380,7 @@ MY LEETCODE JOURNEY
 | [0097-interleaving-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
+| [0132-palindrome-partitioning-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0132-palindrome-partitioning-ii) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [0647-palindromic-substrings](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0647-palindromic-substrings) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2375-construct-smallest-number-from-di-string) |
