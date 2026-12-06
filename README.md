@@ -40,6 +40,7 @@ MY LEETCODE JOURNEY
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
@@ -189,6 +190,7 @@ MY LEETCODE JOURNEY
 | ------- |
 | [0089-gray-code](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0268-missing-number) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Prefix Sum
