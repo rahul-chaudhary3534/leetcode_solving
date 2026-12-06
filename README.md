@@ -83,6 +83,7 @@ MY LEETCODE JOURNEY
 | [0076-minimum-window-substring](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0268-missing-number) |
@@ -279,6 +280,7 @@ MY LEETCODE JOURNEY
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -370,6 +372,7 @@ MY LEETCODE JOURNEY
 | [0091-decode-ways](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [0647-palindromic-substrings](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0647-palindromic-substrings) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2375-construct-smallest-number-from-di-string) |
@@ -565,4 +568,8 @@ MY LEETCODE JOURNEY
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0085-maximal-rectangle) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
