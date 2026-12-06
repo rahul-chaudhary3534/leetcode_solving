@@ -90,6 +90,7 @@ MY LEETCODE JOURNEY
 | [0133-clone-graph](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0138-copy-list-with-random-pointer) |
 | [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
+| [0146-lru-cache](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0268-missing-number) |
@@ -508,6 +509,7 @@ MY LEETCODE JOURNEY
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0138-copy-list-with-random-pointer) |
 | [0143-reorder-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
@@ -604,4 +606,12 @@ MY LEETCODE JOURNEY
 |  |
 | ------- |
 | [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
