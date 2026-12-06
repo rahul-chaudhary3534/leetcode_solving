@@ -332,6 +332,7 @@ MY LEETCODE JOURNEY
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0386-lexicographical-numbers](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0386-lexicographical-numbers) |
 | [0543-diameter-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0543-diameter-of-binary-tree) |
@@ -421,6 +422,7 @@ MY LEETCODE JOURNEY
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0543-diameter-of-binary-tree) |
@@ -448,6 +450,7 @@ MY LEETCODE JOURNEY
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0129-sum-root-to-leaf-numbers](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0144-binary-tree-preorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0543-diameter-of-binary-tree) |
