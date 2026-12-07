@@ -42,6 +42,7 @@ MY LEETCODE JOURNEY
 | [0136-single-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0137-single-number-ii) |
 | [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
+| [0149-max-points-on-a-line](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0149-max-points-on-a-line) |
 | [0152-maximum-product-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -92,6 +93,7 @@ MY LEETCODE JOURNEY
 | [0138-copy-list-with-random-pointer](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0138-copy-list-with-random-pointer) |
 | [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0146-lru-cache) |
+| [0149-max-points-on-a-line](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0268-missing-number) |
@@ -142,6 +144,7 @@ MY LEETCODE JOURNEY
 | [0060-permutation-sequence](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0060-permutation-sequence) |
 | [0089-gray-code](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0096-unique-binary-search-trees) |
+| [0149-max-points-on-a-line](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0268-missing-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -623,4 +626,16 @@ MY LEETCODE JOURNEY
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0146-lru-cache) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
