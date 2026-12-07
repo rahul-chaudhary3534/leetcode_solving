@@ -148,6 +148,7 @@ MY LEETCODE JOURNEY
 | [0096-unique-binary-search-trees](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0149-max-points-on-a-line) |
 | [0168-excel-sheet-column-title](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0268-missing-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -408,6 +409,7 @@ MY LEETCODE JOURNEY
 | [0132-palindrome-partitioning-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0132-palindrome-partitioning-ii) |
 | [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 | [0168-excel-sheet-column-title](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0171-excel-sheet-column-number) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [0647-palindromic-substrings](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0647-palindromic-substrings) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/2375-construct-smallest-number-from-di-string) |
