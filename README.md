@@ -49,6 +49,7 @@ MY LEETCODE JOURNEY
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0164-maximum-gap](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0169-majority-element) |
+| [0174-dungeon-game](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0189-rotate-array) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0215-kth-largest-element-in-an-array) |
@@ -269,6 +270,7 @@ MY LEETCODE JOURNEY
 | [0132-palindrome-partitioning-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0132-palindrome-partitioning-ii) |
 | [0140-word-break-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0152-maximum-product-subarray) |
+| [0174-dungeon-game](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0174-dungeon-game) |
 | [0647-palindromic-substrings](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0918-maximum-sum-circular-subarray) |
 | [1301-number-of-paths-with-max-score](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/1301-number-of-paths-with-max-score) |
@@ -295,6 +297,7 @@ MY LEETCODE JOURNEY
 | [0073-set-matrix-zeroes](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0130-surrounded-regions) |
+| [0174-dungeon-game](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0174-dungeon-game) |
 | [0212-word-search-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0212-word-search-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0240-search-a-2d-matrix-ii) |
 | [1301-number-of-paths-with-max-score](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/1301-number-of-paths-with-max-score) |
