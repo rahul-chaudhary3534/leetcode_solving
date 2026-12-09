@@ -667,4 +667,8 @@ MY LEETCODE JOURNEY
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0164-maximum-gap) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/rahul-chaudhary3534/leetcode_solving/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
